@@ -1,0 +1,29 @@
+[
+  {
+    "id": "ANN001",
+    "title": "Mid-Semester Examination Schedule",
+    "content": "The mid-semester examinations will be conducted from December 5th to December 15th, 2025. Detailed timetable will be published soon.",
+    "date": "2025-11-10",
+    "author": "Examination Cell",
+    "priority": "High",
+    "department": "All"
+  },
+  {
+    "id": "ANN002",
+    "title": "Technical Fest - TechNova 2025",
+    "content": "Registrations are now open for TechNova 2025. Various events including coding competitions, hackathons, and paper presentations.",
+    "date": "2025-11-12",
+    "author": "Student Council",
+    "priority": "Medium",
+    "department": "All"
+  },
+  {
+    "id": "ANN003",
+    "title": "Library Extension Hours",
+    "content": "Library hours extended till 10 PM during examination period. Additional reading rooms available.",
+    "date": "2025-11-14",
+    "author": "Library",
+    "priority": "Low",
+    "department": "All"
+  }
+]

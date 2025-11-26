@@ -1,0 +1,50 @@
+[
+  {
+    "id": "CLS001",
+    "subject": "Data Structures",
+    "code": "21CS32",
+    "faculty": "Dr. Priya Menon",
+    "branch": "Computer Science",
+    "semester": 6,
+    "section": "A",
+    "time": "09:00 - 10:00",
+    "day": "Monday",
+    "room": "CS-101"
+  },
+  {
+    "id": "CLS002",
+    "subject": "Algorithms",
+    "code": "21CS42",
+    "faculty": "Dr. Priya Menon",
+    "branch": "Computer Science",
+    "semester": 6,
+    "section": "A",
+    "time": "10:00 - 11:00",
+    "day": "Tuesday",
+    "room": "CS-102"
+  },
+  {
+    "id": "CLS003",
+    "subject": "Digital Electronics",
+    "code": "21EC31",
+    "faculty": "Prof. Ramesh Rao",
+    "branch": "Electronics & Communication",
+    "semester": 6,
+    "section": "B",
+    "time": "11:00 - 12:00",
+    "day": "Wednesday",
+    "room": "EC-201"
+  },
+  {
+    "id": "CLS004",
+    "subject": "Thermodynamics",
+    "code": "22ME21",
+    "faculty": "Dr. Anjali Singh",
+    "branch": "Mechanical Engineering",
+    "semester": 4,
+    "section": "A",
+    "time": "14:00 - 15:00",
+    "day": "Thursday",
+    "room": "ME-301"
+  }
+]

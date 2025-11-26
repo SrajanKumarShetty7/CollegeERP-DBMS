@@ -1,0 +1,53 @@
+[
+  {
+    "id": "STU001",
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@sahyadri.edu",
+    "phone": "9876543210",
+    "branch": "Computer Science",
+    "semester": 6,
+    "section": "A",
+    "rollNo": "1MS21CS001",
+    "dob": "2003-05-15",
+    "address": "Mangalore, Karnataka",
+    "fatherName": "Rajesh Sharma",
+    "motherName": "Priya Sharma",
+    "guardianPhone": "9876543211",
+    "admissionYear": 2021,
+    "cgpa": 8.5
+  },
+  {
+    "id": "STU002",
+    "name": "Diya Patel",
+    "email": "diya.patel@sahyadri.edu",
+    "phone": "9876543212",
+    "branch": "Electronics & Communication",
+    "semester": 6,
+    "section": "B",
+    "rollNo": "1MS21EC025",
+    "dob": "2003-08-22",
+    "address": "Udupi, Karnataka",
+    "fatherName": "Kiran Patel",
+    "motherName": "Meera Patel",
+    "guardianPhone": "9876543213",
+    "admissionYear": 2021,
+    "cgpa": 9.1
+  },
+  {
+    "id": "STU003",
+    "name": "Rohan Kumar",
+    "email": "rohan.kumar@sahyadri.edu",
+    "phone": "9876543214",
+    "branch": "Mechanical Engineering",
+    "semester": 4,
+    "section": "A",
+    "rollNo": "1MS22ME042",
+    "dob": "2004-02-10",
+    "address": "Bangalore, Karnataka",
+    "fatherName": "Suresh Kumar",
+    "motherName": "Lakshmi Kumar",
+    "guardianPhone": "9876543215",
+    "admissionYear": 2022,
+    "cgpa": 7.8
+  }
+]

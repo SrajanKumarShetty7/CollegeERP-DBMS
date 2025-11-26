@@ -1,0 +1,38 @@
+[
+  {
+    "id": "FAC001",
+    "name": "Dr. Priya Menon",
+    "email": "priya.menon@sahyadri.edu",
+    "phone": "9876543220",
+    "department": "Computer Science",
+    "designation": "Associate Professor",
+    "qualification": "PhD in Computer Science",
+    "experience": 12,
+    "subjects": ["Data Structures", "Algorithms", "Database Management"],
+    "employeeId": "SAH2010001"
+  },
+  {
+    "id": "FAC002",
+    "name": "Prof. Ramesh Rao",
+    "email": "ramesh.rao@sahyadri.edu",
+    "phone": "9876543221",
+    "department": "Electronics & Communication",
+    "designation": "Professor",
+    "qualification": "PhD in Electronics",
+    "experience": 18,
+    "subjects": ["Digital Electronics", "Communication Systems", "VLSI Design"],
+    "employeeId": "SAH2008002"
+  },
+  {
+    "id": "FAC003",
+    "name": "Dr. Anjali Singh",
+    "email": "anjali.singh@sahyadri.edu",
+    "phone": "9876543222",
+    "department": "Mechanical Engineering",
+    "designation": "Assistant Professor",
+    "qualification": "PhD in Mechanical Engineering",
+    "experience": 8,
+    "subjects": ["Thermodynamics", "Fluid Mechanics", "Heat Transfer"],
+    "employeeId": "SAH2015003"
+  }
+]

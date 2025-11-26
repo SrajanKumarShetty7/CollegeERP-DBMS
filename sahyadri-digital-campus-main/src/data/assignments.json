@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ASG001",
+    "title": "Binary Search Tree Implementation",
+    "subject": "Data Structures",
+    "code": "21CS32",
+    "faculty": "Dr. Priya Menon",
+    "branch": "Computer Science",
+    "semester": 6,
+    "section": "A",
+    "dueDate": "2025-12-01",
+    "totalMarks": 20,
+    "description": "Implement BST operations including insertion, deletion, and traversal",
+    "status": "Active",
+    "submissions": 15,
+    "totalStudents": 60
+  },
+  {
+    "id": "ASG002",
+    "title": "Dijkstra's Algorithm",
+    "subject": "Algorithms",
+    "code": "21CS42",
+    "faculty": "Dr. Priya Menon",
+    "branch": "Computer Science",
+    "semester": 6,
+    "section": "A",
+    "dueDate": "2025-11-25",
+    "totalMarks": 25,
+    "description": "Implement shortest path algorithm with visualization",
+    "status": "Pending",
+    "submissions": 42,
+    "totalStudents": 60
+  },
+  {
+    "id": "ASG003",
+    "title": "Heat Exchanger Design",
+    "subject": "Thermodynamics",
+    "code": "22ME21",
+    "faculty": "Dr. Anjali Singh",
+    "branch": "Mechanical Engineering",
+    "semester": 4,
+    "section": "A",
+    "dueDate": "2025-11-30",
+    "totalMarks": 30,
+    "description": "Design calculations for shell and tube heat exchanger",
+    "status": "Active",
+    "submissions": 8,
+    "totalStudents": 45
+  }
+]
